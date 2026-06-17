@@ -1,0 +1,25 @@
+---
+title: "Agentic AI for Environmental Data Science"
+author: 
+  - name: Kat Le
+    url: https://github.com/katleyq
+    affiliation: Bren School of Envrionmental Science & Management
+    affiliation-url: https://bren.ucsb.edu/
+  - name: Sam Shanny-Csik
+    url: https://samanthacsik.github.io/
+    # affiliation: Bren School of Envrionmental Science & Management
+    # affiliation-url: https://bren.ucsb.edu/
+date: April 1, 2027
+format: 
+  html:
+    theme: meds-website-styles.scss
+    mainfont: "Nunito"
+    toc: true
+    toc-location: left
+    toc-depth: 3
+    smooth-scroll: true
+---
+
+{{< include /sections/0-setup.qmd >}}
+
+{{< include /sections/1-slides.qmd >}}
